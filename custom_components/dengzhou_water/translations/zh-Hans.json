@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "邓州水务",
+        "description": "请使用微信扫描下方二维码授权登录"
+      },
+      "qr_login": {
+        "title": "微信扫码登录",
+        "description": "{description}",
+        "data": {}
+      },
+      "select_meter": {
+        "title": "选择账户",
+        "description": "数据将每隔 {day} 天自动刷新",
+        "data": {
+          "cust_id": "账户",
+          "scan_interval": "刷新间隔（天）"
+        }
+      },
+      "reconfigure": {
+        "title": "重新配置",
+        "description": "请使用微信扫描下方二维码授权登录"
+      },
+      "reconfigure_qr": {
+        "title": "重新配置 - 微信扫码",
+        "description": "{description}",
+        "data": {}
+      },
+      "reconfigure_select_meter": {
+        "title": "重新配置 - 选择账户",
+        "description": "数据将每隔 {day} 天自动刷新",
+        "data": {
+          "cust_id": "账户",
+          "scan_interval": "刷新间隔（天）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "网络异常",
+      "invalid_auth": "登录信息无效",
+      "qr_not_scanned": "请使用微信扫码后点击「检查登录状态」",
+      "scan_expired": "二维码已过期，请刷新",
+      "token_failed": "Token获取失败",
+      "unknown": "未知错误",
+      "no_meters": "未找到绑定的账户",
+      "missing_token": "Token缺失"
+    },
+    "abort": {
+      "already_configured": "账号已添加，请勿重复添加",
+      "reconfigure_successful": "重新配置成功",
+      "no_meters": "未找到绑定的账户",
+      "missing_token": "Token缺失"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "邓州水务 - 刷新间隔",
+        "description": "数据将每隔 {day} 天自动刷新",
+        "data": {
+          "scan_interval": "刷新间隔（天）"
+        }
+      }
+    }
+  }
+}

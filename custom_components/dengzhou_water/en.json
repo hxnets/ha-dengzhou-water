@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dengzhou Water",
+        "description": "Scan the QR code with WeChat to authorize login"
+      },
+      "qr_login": {
+        "title": "WeChat QR Login",
+        "description": "{description}",
+        "data": {}
+      },
+      "select_meter": {
+        "title": "Select Account",
+        "description": "Data will auto-refresh every {day} days",
+        "data": {
+          "cust_id": "Account",
+          "scan_interval": "Refresh interval (days)"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure",
+        "description": "Scan the QR code with WeChat to authorize login"
+      },
+      "reconfigure_qr": {
+        "title": "Reconfigure - WeChat QR",
+        "description": "{description}",
+        "data": {}
+      },
+      "reconfigure_select_meter": {
+        "title": "Reconfigure - Select Account",
+        "description": "Data will auto-refresh every {day} days",
+        "data": {
+          "cust_id": "Account",
+          "scan_interval": "Refresh interval (days)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Network error",
+      "invalid_auth": "Invalid login credentials",
+      "qr_not_scanned": "Please scan the QR code and click 'Check Login Status'",
+      "scan_expired": "QR code expired, please refresh",
+      "token_failed": "Token retrieval failed",
+      "unknown": "Unknown error",
+      "no_meters": "No bound accounts found",
+      "missing_token": "Token missing"
+    },
+    "abort": {
+      "already_configured": "Account already added",
+      "reconfigure_successful": "Reconfigured successfully",
+      "no_meters": "No bound accounts found",
+      "missing_token": "Token missing"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Dengzhou Water - Refresh Interval",
+        "description": "Data will auto-refresh every {day} days",
+        "data": {
+          "scan_interval": "Refresh interval (days)"
+        }
+      }
+    }
+  }
+}

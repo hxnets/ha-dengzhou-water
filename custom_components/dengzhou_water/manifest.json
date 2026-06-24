@@ -1,0 +1,11 @@
+{
+  "domain": "dengzhou_water",
+  "name": "邓州水务",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/hxnets/ha-dengzhou-water",
+  "requirements": ["aiohttp", "qrcode[pil]"],
+  "codeowners": [],
+  "integration_type": "device",
+  "iot_class": "cloud_polling"
+}
